@@ -4,3 +4,4 @@
 - 2024-11-25: add security notes
 - 2024-11-25: wire up wallet connect
 - 2024-11-28: add whitelist merkle verification
+- 2024-12-22: add whitelist merkle verification
