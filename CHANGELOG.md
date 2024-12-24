@@ -8,3 +8,4 @@
 - 2024-12-22: add events for tracking
 - 2024-12-23: add tests for the allowlist
 - 2024-12-24: add metadata generation script
+- 2024-12-24: fix mint logic edge case
