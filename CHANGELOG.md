@@ -10,3 +10,4 @@
 - 2024-12-24: add metadata generation script
 - 2024-12-24: fix mint logic edge case
 - 2024-12-27: add .env.example
+- 2024-12-27: update license headers
