@@ -11,3 +11,4 @@
 - 2024-12-24: fix mint logic edge case
 - 2024-12-27: add .env.example
 - 2024-12-27: update license headers
+- 2024-12-27: add events for tracking
